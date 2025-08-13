@@ -5,7 +5,6 @@ Pose Analytics
 Pose Analytics is a Flutter mobile application that captures, analyzes, and visualizes human pose keypoints from images.
 It integrates camera functionalities, image picking, backend pose detection, and real-time Firebase Firestore updates to provide an interactive and informative UI.
 
-
 ✨ Features
 📷 Capture images using the device camera or select from gallery
 
@@ -15,63 +14,52 @@ It integrates camera functionalities, image picking, backend pose detection, and
 
 🖼 Display pose visualizations alongside captured images
 
-
 ⚡ Efficient image display using Flutter assets & caching
 
 🛠 Tech Stack
 Frontend: Flutter, Dart
+
 Backend: Node.js/Express (or your backend stack — specify here)
+
 Database: Firebase Firestore (+ optional SQLite for local storage)
-Pose Detection: (e.g., MediaPipe, OpenPose, TensorFlow )
+
+Pose Detection: (e.g., MediaPipe, OpenPose, TensorFlow)
 
 📚 Important Libraries
-flutter — Core SDK for Flutter app development
+- flutter — Core SDK for Flutter app development
 
-camera — Capture images directly from the device
+- camera — Capture images directly from the device
 
-image_picker — Select images from gallery or camera
+- image_picker — Select images from gallery or camera
 
-http — Make API calls to backend
+- http — Make API calls to backend
 
-cloud_firestore — Real-time Firestore database access
+- cloud_firestore — Real-time Firestore database access
 
-intl — Format timestamps
+- intl — Format timestamps
 
-sqflite — (Optional) Store data locally
+- sqflite — (Optional) Store data locally
 
-path_provider — Access device directories for storage
+- path_provider — Access device directories for storage
 
 📂 Project Structure
-bash
-Copy
-Edit
 lib/
  ├── screens/
- │    ├── CameraScreen.dart       # Capture & upload images
- │    ├── RecordsScreen.dart      # Display pose data from Firestore
+ │    ├── CameraScreen.dart   # Capture & upload images
+ │    ├── RecordsScreen.dart  # Display pose data from Firestore
  ├── utils/
- │    ├── Db.dart                  # SQLite helper (optional)
+ │    ├── Db.dart             # SQLite helper (optional)
 assets/
- └── images/                       # Hardcoded demo images
+ └── images/                  # Hardcoded demo images
 ⚙️ Setup Instructions
+1️⃣ Backend Server
 
-
-Backend server for pose detection (running and accessible)
-
-1 Clone & Install
-bash
-Copy
-Edit
+2️⃣ Clone & Install
 git clone https://github.com/Kishore-67/Pose_Analytics.git
 cd Pose_Analytics
 flutter pub get
-
-2 Configure Firebase
+3️⃣ Configure Firebase
 Add your google-services.json (Android) or GoogleService-Info.plist (iOS)
 
-Update Firestore rules if needed
-
-3 Run the App
-
-
+4️⃣ Run the App
 flutter run
