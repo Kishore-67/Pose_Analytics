@@ -52,14 +52,15 @@ lib/
 assets/
  └── images/                  # Hardcoded demo images
 ⚙️ Setup Instructions
-1️⃣ Backend Server
 
-2️⃣ Clone & Install
+1 Clone & Install
 git clone https://github.com/Kishore-67/Pose_Analytics.git
 cd Pose_Analytics
 flutter pub get
-3️⃣ Configure Firebase
+
+2 Configure Firebase
 Add your google-services.json (Android) or GoogleService-Info.plist (iOS)
 
-4️⃣ Run the App
+3 Run the App
 flutter run
+
