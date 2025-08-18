@@ -52,6 +52,7 @@ class _CameraScreenState extends State<CameraScreen> {
         'POST',
         Uri.parse('https://pose-analytics-backend.onrender.com/pose'),
       );
+      request.fields['filePath'] = fileToUpload.path;
       request.files
           .add(await http.MultipartFile.fromPath('image', fileToUpload.path));
 
