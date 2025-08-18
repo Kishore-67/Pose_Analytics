@@ -38,6 +38,15 @@ dependencies:
   path_provider: ^2.0.11
   http: ^1.2.0
   image_picker: ^1.1.1
+  cloud_firestore: ^4.5.0  # or latest version
+  firebase_core: ^2.13.0   # or latest version
+  intl: ^0.18.0
+  sqflite: ^2.0.0+4
+
+
+
+
+
 
 
 dev_dependencies:
@@ -90,5 +99,10 @@ flutter:
   #       - asset: fonts/TrajanPro_Bold.ttf
   #         weight: 700
   #
-  # For details regarding fonts from package dependencies,
-  # see https://flutter.dev/to/font-from-package
+  # For details regarding fonts from package dependenci
+  assets:
+    - assets/images/image1.jpg
+    - assets/images/image2.jpg
+    - assets/images/image3.jpg
+
+

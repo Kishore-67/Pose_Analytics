@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "64722863083",
+    "project_id": "smartan-ai-45e8b",
+    "storage_bucket": "smartan-ai-45e8b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64722863083:android:9442632b23dab4dfcb8fae",
+        "android_client_info": {
+          "package_name": "com.example.pose_analytic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAahlEovBI2FWupbuWtxPQrXuFIp4dO04M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:64722863083:android:06bc4415d4cd5862cb8fae",
+        "android_client_info": {
+          "package_name": "smartan.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAahlEovBI2FWupbuWtxPQrXuFIp4dO04M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
